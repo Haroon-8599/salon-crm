@@ -1,0 +1,12 @@
+.env
+/storage/uploads/*
+!/storage/uploads/.gitkeep
+/storage/uploads/**/.gitkeep
+/storage/logs/*.log
+/storage/backups/*.sql
+/storage/backups/*.zip
+/storage/installed.lock
+vendor/
+node_modules/
+.DS_Store
+Thumbs.db
